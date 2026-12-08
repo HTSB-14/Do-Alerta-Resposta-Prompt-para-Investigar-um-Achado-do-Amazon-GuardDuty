@@ -174,12 +174,6 @@ O plano era gerar achados reais para alimentar o prompt:
 
 ---
 
-## Próximos passos
-
-Mais adiante na trilha há uma simulação de força bruta com **Medusa** contra uma máquina Linux. Essa atividade é exatamente o que gera um `UnauthorizedAccess:EC2/SSHBruteForce` do lado de quem defende. O plano é adaptar este prompt para esse achado e investigar o próprio ataque.
-
----
-
 ## Referências
 
 - [Tipos de achado do Amazon GuardDuty](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-active.html)
