@@ -16,7 +16,6 @@ O objetivo é escrever um prompt que transforme um achado do Amazon GuardDuty em
 - [Plano de testes (hipotético)](#plano-de-testes-hipotético)
 - [Checklist de validação da resposta](#checklist-de-validação-da-resposta)
 - [Tentativa prática na AWS](#tentativa-prática-na-aws)
-- [Próximos passos](#próximos-passos)
 - [Referências](#referências)
 
 ---
